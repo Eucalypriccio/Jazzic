@@ -6,12 +6,13 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
 .venv
 baseline
 ACE-Step-1.5
+dataset
 dataset_qwen
 raw_audio
 report
 results
 visualize
+generated_audio
